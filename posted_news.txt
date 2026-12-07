@@ -1040,3 +1040,4 @@ https://www.theverge.com/ai-artificial-intelligence/1027344/amazon-microsoft-alp
 https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools
 https://finance.yahoo.com/markets/stocks/article/musk-bids-farewell-to-cybertruck-as-tesla-bets-on-robots-and-self-driving-162259557.html
 https://www.bbc.co.uk/news/articles/cm742wxl49p1o
+https://hackaday.com/2026/11/08/space-invaders-on-a-vfd/
