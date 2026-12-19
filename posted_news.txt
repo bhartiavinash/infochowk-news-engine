@@ -1070,3 +1070,4 @@ https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-euro
 https://www.cnet.com/tech/services-and-software/data-center-air-pollution-detected-from-space-study/
 https://www.businessinsider.com/elon-musk-wanted-spacex-tesla-merger-2026-12
 https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai
+https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds
