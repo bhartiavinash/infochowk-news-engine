@@ -1069,3 +1069,4 @@ https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business
 https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/
 https://www.cnet.com/tech/services-and-software/data-center-air-pollution-detected-from-space-study/
 https://www.businessinsider.com/elon-musk-wanted-spacex-tesla-merger-2026-12
+https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai
