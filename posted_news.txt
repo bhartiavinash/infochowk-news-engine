@@ -1088,3 +1088,4 @@ https://www.theverge.com/tech/1055733/google-gemini-ai-agent
 https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
 https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/
 https://www.wired.com/story/expired-tired-wired-hollywood-ai/
+https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
