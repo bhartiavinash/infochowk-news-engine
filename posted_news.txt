@@ -1090,3 +1090,4 @@ https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/
 https://www.wired.com/story/expired-tired-wired-hollywood-ai/
 https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
 https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
+https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
